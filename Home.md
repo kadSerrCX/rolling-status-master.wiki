@@ -11,3 +11,6 @@ Won't last
 ***
 
 ## Abroad Just-In-Time hypothesis 
+At first top-level entries what a base64 decoder did was to triagge low-level hex128 so as key reading and writing it can clearly be ClearType 2.0 in the first version of the **dotnet/NuGet** package.
+> [!NOTE]
+> Consider that Wiki still in development process. And is trying to compile Windows 8.1 trough version-latest. 
