@@ -19,6 +19,7 @@ The latest build-v17.61.0 is currently being released, for a introductory file w
 >[!WARNING]
 >Install lates PSWABuilder version build-v17.61.0 MANDATORY ![pswaBuilder](https://drive.google.com/drive/folders/1HhTAdZdQMcgSrLW1H1smo0ojXJmLWE4t?hl=es)
 ![PSWA](https://drive.google.com/drive/folders/1HhTAdZdQMcgSrLW1H1smo0ojXJmLWE4t?hl=es)
+
 On the latest **ThreadSanitizer** the capable pointer to store 16 bit was even simpler than request a token forwarding the modern C++11 i.e: [std::unique_ptr](https://learn.microsoft.com/es-es/cpp/standard-library/unique-ptr-class?view=msvc-180) so called One owner at a time- no copying, only moving.
 [std::shared_ptr](https://learn.microsoft.com/es-es/cpp/standard-library/shared-ptr-class?view=msvc-180) _Split ownership_;stays alive until the last owner lets go.
 [std::weak_ptr](https://learn.microsoft.com/es-es/cpp/standard-library/weak-ptr-class?view=msvc-180) Simply observes a [shared_ptr](https://learn.microsoft.com/es-es/cpp/cpp/how-to-create-and-use-shared-ptr-instances?view=msvc-180) without keeping it alive.
